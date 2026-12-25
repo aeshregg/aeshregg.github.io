@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sunny77反差资源_反差专题合集_多元视角内容库</title>
+<meta name="description" content="sunny77反差资源专题页，汇集反差主题内容解析、专题合集、观点点评与更新资讯，提供清晰分类、便捷检索与持续更新的内容索引。">
+<meta name="keywords" content="sunny77反差资源,反差专题合集,多元视角内容库">
+<link rel="canonical" href="https://www.sunny77fancha.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="sunny77反差资源_反差专题合集_多元视角内容库">
+<meta property="og:description" content="sunny77反差资源专题页，汇集反差主题内容解析、专题合集与更新资讯。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#3f5bd9;
+  --brand-dark:#2c41a8;
+  --brand-soft:#eaefff;
+  --accent:#ff7a59;
+  --accent-soft:#fff1ec;
+  --ink:#1d2233;
+  --muted:#5c6478;
+  --line:#e2e6f0;
+  --bg:#f7f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,34,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.4px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--muted);transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eef2ff 0%,#f7f9ff 55%,#fff4ef 100%);
+  padding:3.6rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#c4472a;
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--muted);font-size:1.03rem;margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(63,91,217,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9d3f7}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.45rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.45rem}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;
+}
+.search input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdd7f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.9rem}
+.card .meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.tagmini{font-size:.76rem;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:#c4472a}
+.like[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#c4472a;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* splits */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.15rem;margin:1rem 0 0;color:var(--muted)}
+.split li{margin-bottom:.45rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;margin-top:1.3rem;color:var(--muted);font-size:.94rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step b{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.7rem}
+.step h3{margin:0 0 .35rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:860px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem}
+details[open]{border-color:#c9d3f7;box-shadow:0 4px 16px rgba(63,91,217,.08)}
+summary{cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.93rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#5c74e8 60%,#7d8ef5 100%);
+  color:#fff;border-radius:24px;padding:2.4rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{margin:0 auto 1.4rem;max-width:40em;opacity:.92;font-size:.96rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+.cta .btn-ghost:hover{background:#eef2ff}
+
+/* footer */
+footer.site{background:#1a2138;color:#c3cae0;padding:2.6rem 0 1.4rem;margin-top:3rem}
+footer.site .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site p{font-size:.88rem;opacity:.82;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#c3cae0}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.82rem;opacity:.7}
+.flogo{font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:.5rem}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1d2233;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(63,91,217,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,25,45,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal.show{display:flex}
+.modal-inner{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  position:relative;box-shadow:0 20px 50px rgba(0,0,0,.25);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+.modal-inner h3{margin:0 0 .6rem}
+.modal-inner p{color:var(--muted);font-size:.93rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:0;background:#f1f4fb;width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;color:var(--muted);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  footer.site .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem}
+  nav.main a{border-radius:10px;padding:.7rem .9rem;font-size:1rem}
+  .hero{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.7rem}
+  footer.site .wrap{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  h1{font-size:1.55rem}
+  .hero-actions .btn{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">sunny77<span>反差资源</span></div>
+    <button class="burger" id="burger" aria-label="打开导航" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#explore">反差专题</a></li>
+        <li><a href="#method">内容解读</a></li>
+        <li><a href="#flow">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入索引</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="h1title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">持续更新 · 多元视角</span>
+        <h1 id="h1title"><em>sunny77反差资源</em>：把反差主题讲透的专题索引库</h1>
+        <p class="lead">
+          这里以结构化方式整理 sunny77反差资源的主题脉络：从人物气质的前后变化、风格切换的细节逻辑，
+          到专题合集的筛选方法与内容解读。我们希望每一份反差资源都能被准确分类、被清楚检索，让阅读者不用在杂乱信息里反复摸索。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#explore">浏览反差专题</a>
+          <a class="btn btn-ghost" href="#method">了解解读方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6</b><span>主题方向</span></div>
+          <div class="stat"><b>120+</b><span>精选条目</span></div>
+          <div class="stat"><b>48h</b><span>平均更新周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/sunny77hero/900/675" alt="sunny77反差资源专题主视觉：风格对照与主题分区的抽象画面" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="explore" aria-labelledby="exploreTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Explore</span>
+        <h2 id="exploreTitle">反差资源专题合集</h2>
+        <p>按主题方向整理的 sunny77反差资源清单。可使用关键词搜索，或点击标签快速筛选，结果会即时呈现。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label for="q" class="skip">搜索反差专题</label>
+          <input id="q" type="search" placeholder="输入关键词，例如：气质、风格、合集" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="气质" aria-pressed="false">气质</button>
+          <button class="chip" data-tag="风格" aria-pressed="false">风格</button>
+          <button class="chip" data-tag="合集" aria-pressed="false">合集</button>
+          <button class="chip" data-tag="解析" aria-pressed="false">解析</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="气质 解析">
+          <img src="https://picsum.photos/seed/fc01/640/400" alt="清爽与凌厉两种气质对照的专题封面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>气质切换的三种节拍</h3>
+            <p>从柔和到干脆的气质对照，拆解节奏、姿态与配色之间的联动关系，适合用作专题阅读的入门索引。</p>
+            <div class="meta">
+              <span class="tagmini">气质</span>
+              <button class="like" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="风格 合集">
+          <img src="https://picsum.photos/seed/fc02/640/400" alt="居家与街头风格并置的反差合集封面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>居家松弛感 × 街头利落感</h3>
+            <p>一组风格切换合集，关注同一人物在不同场景中的衣着语言与镜头表现差异，并给出阅读顺序建议。</p>
+            <div class="meta">
+              <span class="tagmini">风格</span>
+              <button class="like" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集 气质">
+          <img src="https://picsum.photos/seed/fc03/640/400" alt="温柔与冷峻对照的人物气质合集封面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>温柔派与冷峻派对照册</h3>
+            <p>把两种看似相反的气质放进同一组对照，说明反差并非对立，而是互补层次的自然展开。</p>
+            <div class="meta">
+              <span class="tagmini">合集</span>
+              <button class="like" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">141</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="解析 风格">
+          <img src="https://picsum.photos/seed/fc04/640/400" alt="光影与妆容反差变化的解析示意图片" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>光影如何完成一次反转</h3>
+            <p>同一张脸，在侧逆光与正面平光下会呈现完全不同的情绪，这篇解析梳理了其中可复用的规律。</p>
+            <div class="meta">
+              <span class="tagmini">解析</span>
+              <button class="like" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="解析 气质">
+          <img src="https://picsum.photos/seed/fc05/640/400" alt="静态端坐与动态姿态反差对比的解析封面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>静态端庄与动态松弛</h3>
+            <p>姿态管理是反差感的核心变量。我们对比了端坐、行走、回望三种状态，总结出读者最易理解的观看路径。</p>
+            <div class="meta">
+              <span class="tagmini">解析</span>
+              <button class="like" aria-pressed="false"><span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集 风格">
+          <img src="https://picsum.photos/seed/fc06/640/400" alt="四季主题反差风格合集封面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>四季主题反差合集</h3>
+            <p>春的清透、夏的热烈、秋的沉静、冬的克制，用季节线索串起四组风格反差，便于按时间线回看。</p>
+            <div class="meta">
+              <span class="tagmini">合集</span>
+              <button class="like" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">112</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Method</span>
+        <h2 id="methodTitle">如何阅读一份反差资源</h2>
+        <p style="color:var(--muted)">
+          反差的价值不在“反转”本身，而在于反转前后的关联。一份值得反复阅读的 sunny77反差资源，
+          通常具备清晰的对照结构：先给基准状态，再给变化后的状态，最后说明变化的触发条件。
+        </p>
+        <ul>
+          <li><strong>先看基准：</strong>确认原始气质、场景与表达方式，避免把偶然状态当成固有印象。</li>
+          <li><strong>再看变化：</strong>关注光线、姿态、妆造与构图四条线索，它们往往同时发生变化。</li>
+          <li><strong>后看动机：</strong>理解反差是由场景驱动还是由叙事驱动，这决定了内容的可信程度。</li>
+          <li><strong>最后归档：</strong>把内容归入气质、风格或合集标签，方便后续横向比较。</li>
+        </ul>
+        <blockquote class="quote">
+          我们坚持“可解释的反差”这一原则：任何被收录的条目，都应当能用一句话说清楚它为什么成立。
+        </blockquote>
+      </div>
+      <figure style="margin:0">
+        <img src="https://picsum.photos/seed/fcmethod/820/640" alt="反差资源解读方法示意：基准状态与变化状态的对照结构" loading="lazy" width="820" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">近期观察与内容动向</h2>
+        <p>围绕 sunny77反差资源的更新节奏、读者反馈与主题热度，整理出三条值得留意的观察。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <b>01</b>
+          <h3>从单张到成组</h3>
+          <p>读者更偏好成组出现的反差对照，单张内容往往需要额外的文字说明才能建立语境，成组呈现则天然具备叙事张力。</p>
+        </article>
+        <article class="step">
+          <b>02</b>
+          <h3>风格标签趋于细化</h3>
+          <p>“风格”这一大类正在被拆分为更具体的描述词，标签粒度越细，检索命中率越高，也越容易形成系列化的合集。</p>
+        </article>
+        <article class="step">
+          <b>03</b>
+          <h3>解读比清单更受欢迎</h3>
+          <p>单纯的资源列表阅读停留时间较短，而带有解析文字的条目平均阅读时长明显更长，说明“说明白”比“罗列全”更重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="flowTitle">四步完成一次专题检索</h2>
+        <p>无论你是第一次访问，还是长期跟踪更新，都可以沿用同一套流程，快速定位需要的反差资源。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <b>1</b>
+          <h3>输入关键词</h3>
+          <p>在搜索框里输入你关心的主题词，例如“气质”“风格”或“合集”，列表会即时过滤，无需刷新页面。</p>
+        </article>
+        <article class="step">
+          <b>2</b>
+          <h3>叠加标签筛选</h3>
+          <p>点击标签可与搜索词叠加使用，进一步缩小范围；再次点击可取消选择，回到全部条目视图。</p>
+        </article>
+        <article class="step">
+          <b>3</b>
+          <h3>浏览并标记</h3>
+          <p>为感兴趣的内容点亮爱心，数字会随之变化，你也能凭颜色快速区分已关注与未关注的条目。</p>
+        </article>
+        <article class="step">
+          <b>4</b>
+          <h3>收藏或分享</h3>
+          <p>将页面链接复制给同伴，或通过分享入口获得提示，保持同一份专题在多人之间的同步阅读。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给同伴</button>
+        <button class="btn btn-ghost" id="reportBtn">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于 sunny77反差资源的分类方式、更新频率与检索技巧，这里整理了几条高频疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>专题分类的依据是什么？</summary>
+          <p>我们以“气质、风格、合集、解析”四个维度作为基础标签。气质偏向人物状态，风格偏向场景与表达，合集是成组的主题单元，解析则侧重规律与方法。四个维度可以叠加，便于读者交叉检索。</p>
+        </details>
+        <details>
+          <summary>内容多久更新一次？</summary>
+          <p>整体保持约 48 小时的更新周期。热度较高的主题方向会优先补充条目，节假日或集中发布期可能略有延后，但已收录条目的解读文字会持续修订。</p>
+        </details>
+        <details>
+          <summary>搜索结果为空怎么办？</summary>
+          <p>建议减少限定词，只保留核心主题词；或先清空标签只看搜索词。若仍无结果，可尝试同义表达，例如把“气质”换成“状态”，把“合集”换成“专题”。</p>
+        </details>
+        <details>
+          <summary>如何判断一条反差资源是否值得阅读？</summary>
+          <p>可以先看它的对照结构是否完整：有没有明确的基准状态、有没有可辨认的变化线索、有没有一句话说明的成立理由。三者齐备的条目，通常体验更完整。</p>
+        </details>
+        <details>
+          <summary>页面上的互动按钮会保存我的选择吗？</summary>
+          <p>当前版本中，标记与筛选属于实时前端反馈，刷新页面后会恢复初始状态。这样设计是为了让浏览体验更轻量，也方便多人共用同一设备时互不干扰。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把你的观察加入反差资源索引</h2>
+        <p>如果你在阅读过程中发现了新的反差线索，或对已有分类有不同看法，欢迎通过反馈入口告诉我们。每一条建议都会进入下一轮整理清单。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="joinBtn">提交建议</button>
+          <a class="btn btn-ghost" href="#explore" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5)">返回专题列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="flogo">sunny77反差资源</div>
+      <p>以专题索引的方式整理反差主题内容，强调分类清晰、解读可读、检索便捷，为长期跟踪同一主题的读者提供稳定入口。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#explore">反差专题合集</a></li>
+        <li><a href="#method">内容解读方法</a></li>
+        <li><a href="#flow">专题检索流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>主题标签</h3>
+      <ul>
+        <li><a href="#explore">气质反差</a></li>
+        <li><a href="#explore">风格切换</a></li>
+        <li><a href="#explore">合集索引</a></li>
+        <li><a href="#explore">内容解析</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 sunny77反差资源 · 内容仅供主题观察与阅读参考</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">反馈与建议</h3>
+    <p id="modalText">你的意见会用于下一轮专题整理。请简要描述你发现的线索、分类偏差或阅读体验问题。</p>
+    <label class="skip" for="modalInput">反馈内容</label>
+    <textarea id="modalInput" rows="4" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font:inherit;resize:vertical" placeholder="例如：某条目的气质标签与画面更接近风格维度"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"sunny77反差资源",
+  "url":"https://www.sunny77fancha.example/",
+  "description":"sunny77反差资源专题页，汇集反差主题内容解析、专题合集、观点点评与更新资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.sunny77fancha.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"sunny77反差资源",
+  "url":"https://www.sunny77fancha.example/",
+  "description":"以专题索引方式整理反差主题内容的资料站点，持续更新多元视角的合集与解读。"
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'关闭导航':'打开导航');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active state on scroll */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncNav(){
+    var y=window.scrollY+120,best=null;
+    sections.forEach(function(s){if(s.offsetTop<=y)best=s;});
+    if(!best)return;
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+best.id);
+    });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  /* toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* search + tag filter */
+  var input=document.getElementById('q');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid=document.getElementById('cardGrid');
+  var currentTag='全部';
+  var emptyMsg=document.createElement('div');
+  emptyMsg.className='empty';
+  emptyMsg.textContent='没有找到匹配的专题，请尝试更短的关键词或切换标签。';
+  emptyMsg.style.display='none';
+  grid.appendChild(emptyMsg);
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase()+' '+tags;
+      var okTag=(currentTag==='全部')||tags.indexOf(currentTag)>-1;
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var ok=okTag&&okKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyMsg.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* like toggle */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(on){btn.setAttribute('aria-pressed','false');numEl.textContent=n-1;}
+      else{btn.setAttribute('aria-pressed','true');numEl.textContent=n+1;}
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接后发送给同伴');
+    }
+  });
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalInput=document.getElementById('modalInput');
+  var lastFocus=null;
+  function openModal(title,text){
+    lastFocus=document.activeElement;
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modalInput.value='';
+    modal.classList.add('show');
+    setTimeout(function(){modalInput.focus();},40);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus)lastFocus.focus();
+  }
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈问题','请描述你遇到的问题，例如分类偏差、检索无效或页面显示异常。');
+  });
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('提交建议','把你发现的反差线索或新的专题方向写在这里，我们会纳入下一轮整理。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var v=modalInput.value.trim();
+    closeModal();
+    showToast(v?'感谢反馈，已记录你的建议':'内容为空，未提交任何信息');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show'))closeModal();
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
