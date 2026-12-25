@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大型cs真人实战_室内外战术射击基地_团建战队长沙体验</title>
+<meta name="description" content="大型cs真人实战基地，提供室内外战术射击、团队对抗、城市据点争夺等项目，覆盖长沙周边，适合团建、聚会与科技爱好者实景体验。">
+<meta name="keywords" content="大型cs真人实战,真人cs实战基地,战术射击,团队对抗,长沙真人cs,室内cs场地">
+<meta property="og:title" content="大型CS真人实战 | 室内外战术射击基地">
+<meta property="og:description" content="大型CS真人实战基地，室内外战术对抗、城市据点争夺、团队策略协作，真实还原射击战场体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0c1520;
+  --bg-soft:#13212f;
+  --panel:#18293a;
+  --line:#25405a;
+  --text:#e9f1f8;
+  --muted:#a8bfd3;
+  --primary:#ff8a1f;
+  --primary-2:#ffb65c;
+  --accent:#27c2b0;
+  --danger:#ff5d5d;
+  --radius:14px;
+  --shadow:0 12px 32px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(39,194,176,.18), transparent 60%),
+    radial-gradient(900px 520px at 0% 20%, rgba(255,138,31,.16), transparent 62%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#20140a;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(12,21,32,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  display:grid;place-items:center;color:#2a1704;font-weight:900;font-size:1rem;
+  box-shadow:0 6px 18px rgba(255,138,31,.3);
+}
+.brand small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:1.6px}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;font-size:1.05rem;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:9px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,138,31,.14);color:var(--text);outline:none}
+.nav a.cta{
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#2a1704;font-weight:700;margin-left:.4rem;
+}
+.nav a.cta:hover{filter:brightness(1.08)}
+
+/* hero */
+.hero{position:relative;padding:4.2rem 0 3.4rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:2px;
+  color:var(--primary-2);border:1px solid rgba(255,182,92,.4);
+  padding:.3rem .8rem;border-radius:999px;background:rgba(255,138,31,.08);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:1rem 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--primary-2)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#2a1704;box-shadow:0 10px 24px rgba(255,138,31,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,138,31,.36)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{background:rgba(39,194,176,.12);border-color:rgba(39,194,176,.5)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--primary-2)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-media:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(12,21,32,.82);border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;color:var(--text);backdrop-filter:blur(6px);
+}
+.hero-badge b{color:var(--accent)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-size:.8rem;letter-spacing:2px;font-weight:700;margin:0 0 .4rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:linear-gradient(180deg,rgba(24,41,58,.95),rgba(19,33,47,.95));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .22s ease,border-color .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,138,31,.55);box-shadow:0 14px 30px rgba(0,0,0,.32)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-size:1.2rem;
+  background:rgba(255,138,31,.14);color:var(--primary-2);margin-bottom:.7rem;
+}
+
+/* scenario tabs/filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:rgba(39,194,176,.6);color:var(--text)}
+.chip.active{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#2a1704;border-color:transparent;font-weight:700}
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.scene{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel);
+  display:flex;flex-direction:column;transition:transform .22s,border-color .22s;
+}
+.scene:hover{transform:translateY(-4px);border-color:rgba(255,138,31,.55)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.scene-body h3{margin:0 0 .35rem;font-size:1.02rem}
+.scene-body p{margin:0 0 .8rem;color:var(--muted);font-size:.88rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{font-size:.74rem;color:var(--accent);background:rgba(39,194,176,.12);border:1px solid rgba(39,194,176,.3);padding:.15rem .55rem;border-radius:999px}
+.card-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:9px;
+  padding:.32rem .7rem;font-size:.8rem;cursor:pointer;transition:all .2s;
+}
+.mini:hover{color:var(--text);border-color:rgba(39,194,176,.6)}
+.mini.liked{color:var(--primary-2);border-color:rgba(255,138,31,.6);background:rgba(255,138,31,.12)}
+.mini.saved{color:var(--accent);border-color:rgba(39,194,176,.6);background:rgba(39,194,176,.12)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);padding:2rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:linear-gradient(180deg,rgba(24,41,58,.9),rgba(19,33,47,.9));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem 1.15rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:900;font-size:1.5rem;color:rgba(255,138,31,.55);
+}
+.step h3{margin:.3rem 0 .45rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:rgba(24,41,58,.72);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;color:var(--text);
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--primary-2);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.9rem}
+.faq-a p{margin:0 1.15rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,rgba(255,138,31,.16),rgba(39,194,176,.14));
+  border:1px solid var(--line);border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-band p{margin:0;color:var(--muted)}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:rgba(8,14,21,.7);padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{margin:0 0 .8rem;font-size:.94rem;color:var(--text)}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-grid li,.footer-grid p{color:var(--muted);font-size:.88rem;margin:0}
+.footer-grid a:hover{color:var(--primary-2)}
+.footer-bottom{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;color:#879db0;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16273a;border:1px solid var(--line);color:var(--text);
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#backTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#2a1704;border:0;
+  font-size:1.15rem;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(255,138,31,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.scene-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:rgba(12,21,32,.98);border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    display:none;gap:.25rem;
+  }
+  .nav.open{display:flex}
+  .nav a.cta{margin:.35rem 0 0;text-align:center;justify-content:center}
+  .header-inner{position:relative}
+  .grid-3,.scene-grid,.steps{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+  section{padding:2.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="大型cs真人实战 首页">
+      <span class="brand-mark" aria-hidden="true">CS</span>
+      <span>大型cs真人实战<small>TACTICAL ARENA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#features">场地优势</a>
+      <a href="#scenes">实战场景</a>
+      <a href="#process">开打流程</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#booking">预约体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">室内外联动 · 全装战术装备</span>
+        <h1>大型cs真人实战，让每一次配合<em>都有真实回响</em></h1>
+        <p class="lead">4000㎡室内外复合战场，配激光感应与电子计分系统，覆盖据点争夺、人质营救、街巷突入等大型cs真人实战玩法。无论是企业团建、朋友聚会还是战术爱好者约战，都能按人数与强度定制对局方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">查看可约场次</a>
+          <a class="btn btn-ghost" href="#scenes">浏览实战场景</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4000㎡</b><span>室内外复合战场</span></div>
+          <div class="stat"><b>12种</b><span>大型实战任务模式</span></div>
+          <div class="stat"><b>4.9分</b><span>体验者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1000&q=70" alt="大型cs真人实战室内战场，队员佩戴护具执行据点争夺任务" loading="eager">
+        <span class="hero-badge">电子计分实时回传 · <b>无痛感应装备</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">WHY US</p>
+        <h2>大型cs真人实战基地的四项硬实力</h2>
+        <p>场地规模、装备精度、裁判体系与安全流程共同决定对局质量。我们把大型cs真人实战的每个环节都做成可核验的标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>复合地形，火力线更真实</h3>
+          <p>室内区以窄巷、掩体群、上下层平台构成近距离交火，室外区保留开阔草坪与沙袋阵地，支持多人分兵包抄，让大型cs真人实战具备完整的空间纵深。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚙</div>
+          <h3>感应装备，命中即时可见</h3>
+          <p>采用激光感应背心与电子记分终端，命中、击倒、复活数据同步到记分台，避免人工判定的争议，也让团队成绩可以现场复盘。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡</div>
+          <h3>安全流程，全员护航</h3>
+          <p>入场前完成护具检查与安全讲解，每局配备主裁判与场地巡视员，关键通道设置软包与缓冲，儿童与新手可切换低强度模式。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏱</div>
+          <h3>弹性时段，随到随战</h3>
+          <p>工作日下午、周末全天均可预约，20人以上团队可拆分多轮循环赛，配合热身区与休息区，保证等候期间不空场。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📊</div>
+          <h3>赛后数据，复盘有据</h3>
+          <p>每场输出团队胜率、个人命中与存活时长，可作为活动总结与团队评优的参考，也方便战术爱好者针对性训练。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>任务化玩法，不重复</h3>
+          <p>从城市清剿到护送护送任务，每局设明确目标与时间限制，避免单纯的乱打，让大型cs真人实战充满策略讨论空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">SCENARIOS</p>
+        <h2>按玩法筛选你的实战场景</h2>
+        <p>点击下方标签筛选，快速找到适合团队人数与经验水平的场景；每个场景都标注了时长、建议人数与难度。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="team">团队对抗</button>
+        <button class="chip" data-filter="rescue">目标营救</button>
+        <button class="chip" data-filter="city">城市据点</button>
+        <button class="chip" data-filter="night">夜战</button>
+      </div>
+
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene" data-cat="team city">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战城市据点争夺，队员在掩体后交叉火力掩护" loading="lazy">
+          <div class="scene-body">
+            <h3>城市据点争夺</h3>
+            <p>三处据点依次开启，攻守双方围绕通道与二层平台展开拉锯，适合 12 至 30 人的大组别对局。</p>
+            <div class="tags"><span class="tag">60分钟</span><span class="tag">12-30人</span><span class="tag">中等难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">👍 点赞 128</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="rescue team">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战营救任务，小队在室内通道执行护送目标路线" loading="lazy">
+          <div class="scene-body">
+            <h3>人质营救行动</h3>
+            <p>营救组护送目标穿过封锁区，防守方设置伏击点。重团队沟通与路线预判，适合企业团建分组。</p>
+            <div class="tags"><span class="tag">45分钟</span><span class="tag">10-24人</span><span class="tag">中等难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">👍 点赞 96</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战团队歼灭赛，双方在室外草坪阵地对峙" loading="lazy">
+          <div class="scene-body">
+            <h3>经典歼灭对抗</h3>
+            <p>标准红蓝对抗，先达成歼灭或占点目标者胜。规则清晰、上手快，是新手体验大型cs真人实战的首选。</p>
+            <div class="tags"><span class="tag">30分钟</span><span class="tag">8-20人</span><span class="tag">入门难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="154">👍 点赞 154</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="city team">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战街巷清剿，队员沿窄巷推进搜索" loading="lazy">
+          <div class="scene-body">
+            <h3>窄巷清剿战</h3>
+            <p>连续弯道与小房间构成高压交火区，考验掩护与换弹节奏，体验者需要提前约定推进信号。</p>
+            <div class="tags"><span class="tag">40分钟</span><span class="tag">10-20人</span><span class="tag">高难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="87">👍 点赞 87</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战夜战场景，场地灯光在黑暗中形成明暗交界" loading="lazy">
+          <div class="scene-body">
+            <h3>暗场夜战</h3>
+            <p>低照度环境配合定点灯光与荧光标识，耳机口令成为关键，适合已经熟悉的队伍挑战默契。</p>
+            <div class="tags"><span class="tag">50分钟</span><span class="tag">12-24人</span><span class="tag">高难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="73">👍 点赞 73</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="rescue night">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="大型cs真人实战双点封锁任务，小队在休息区商讨行进路线" loading="lazy">
+          <div class="scene-body">
+            <h3>双点封锁突入</h3>
+            <p>两处通道同步开启，双方需分兵牵制，主攻与佯攻配合决定成败，适合战术讨论型团队。</p>
+            <div class="tags"><span class="tag">45分钟</span><span class="tag">14-28人</span><span class="tag">高难度</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="65">👍 点赞 65</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>当前筛选下暂无可展示的场景，请切换其他标签或查看全部。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">HOW IT WORKS</p>
+        <h2>从进场到开打，四步完成</h2>
+        <p>首次参与大型cs真人实战的体验者无需担心流程复杂，现场引导员会按顺序完成全部环节。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选场与预约</h3>
+          <p>告知人数、时段与偏好模式，客服会给出场地组合建议与预估时长，确认后锁定场次。</p>
+        </article>
+        <article class="step">
+          <h3>装备与讲解</h3>
+          <p>领取感应背心、护目镜与发射器，完成试射校准，统一听取安全规则与禁止区域提示。</p>
+        </article>
+        <article class="step">
+          <h3>分组与热身</h3>
+          <p>按经验水平均分队伍，热身区进行短距离练习，裁判同步说明本局胜负条件。</p>
+        </article>
+        <article class="step">
+          <h3>开战与复盘</h3>
+          <p>多轮循环对局后统一看记分榜，裁判针对关键回合做简要讲解，方便下一轮调整战术。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>大型cs真人实战常见问题</h2>
+        <p>预约前最常被问到的几件事，点击标题展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有射击经验可以参加大型cs真人实战吗？</button>
+          <div class="faq-a"><p>可以。装备为激光感应，无实体弹丸，讲解环节会演示持握姿势与基础走位。首次体验的团队建议从经典歼灭对抗开始，单局时长控制在30分钟以内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一场大型cs真人实战大概需要多久？</button>
+          <div class="faq-a"><p>包含讲解、热身与多轮对局，整体约2至3小时。若选择夜战或营救任务，建议预留3.5小时，避免因节奏紧凑压缩复盘时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青少年可以参加吗，强度能调整吗？</button>
+          <div class="faq-a"><p>12岁以上可在监护人确认后参加。现场可切换低强度模式，缩短复活时间与移动路线，并增加巡视员密度，确保安全边界清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨天还能进行实战吗？</button>
+          <div class="faq-a"><p>室内区不受天气影响，雨天会自动把主要对局调整到室内复合区，室外任务改为短时轮换，并按实际场次补足时长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多人团建如何分组更公平？</button>
+          <div class="faq-a"><p>会记录每位体验者的首局表现，按命中率与移动速度进行区间配对，再参考部门与性别进行微调，减少实力悬殊导致的一边倒。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>预订你的大型cs真人实战场次</h2>
+          <p>提供人数、日期与心仪玩法，我们将在半小时内回传场地排期与装备清单，并协助安排休息区与用餐时段。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制预约链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给队友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大型cs真人实战基地</h4>
+        <p>室内外复合战术场地，提供团队对抗、目标营救、城市据点与夜战等多种实景玩法，支持团建与聚会定制。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">场地优势</a></li>
+          <li><a href="#scenes">实战场景</a></li>
+          <li><a href="#process">开打流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>体验信息</h4>
+        <ul>
+          <li>开放时间：09:30 — 22:00</li>
+          <li>建议人数：8 — 30人</li>
+          <li>装备：感应背心 / 护目镜</li>
+          <li>地址：市郊战术运动产业园</li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务承诺</h4>
+        <ul>
+          <li>入场前统一安全讲解</li>
+          <li>每局配备主裁判</li>
+          <li>天气原因可改期</li>
+          <li>赛后计分数据留存</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大型cs真人实战 · 战术运动体验</span>
+      <span>安全第一 · 团队优先 · 数据复盘</span>
+    </div>
+  </div>
+</footer>
+
+<span id="toast" role="status" aria-live="polite"></span>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var scenes=document.querySelectorAll('.scene');
+  var empty=document.getElementById('emptyState');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      scenes.forEach(function(s){
+        var ok=f==='all'||s.getAttribute('data-cat').indexOf(f)!==-1;
+        s.style.display=ok?'':'none';
+        if(ok)visible++;
+      });
+      empty.hidden=visible>0;
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var num=liked?base+1:base;
+      btn.textContent='👍 点赞 '+num;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已移出收藏列表');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('预约链接已复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('预约链接已复制');}catch(e){showToast('请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'大型cs真人实战基地',text:'一起组队打一场大型cs真人实战',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制链接后发送给队友');
+    }
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsActivityLocation",
+  "name":"大型cs真人实战基地",
+  "description":"室内外复合战术场地，提供大型cs真人实战团队对抗、目标营救、城市据点与夜战等实景体验。",
+  "activityType":"真人CS战术射击",
+  "priceRange":"$$",
+  "openingHours":"Mo-Su 09:30-22:00",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"长沙",
+    "addressRegion":"湖南",
+    "addressCountry":"CN"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.9",
+    "reviewCount":"216"
+  }
+}
+</script>
+</body>
+</html>
